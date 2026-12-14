@@ -92,7 +92,7 @@ function Products() {
   const { setCart } = useContext(CartContext);
 
   useEffect(() => {
-    fetch("https://fakestoreapi.com/products")
+   fetch("https://online-shop-jj0x.onrender.com/api/products")
       .then(res => res.json())
       .then(data => setProducts(data))
       .catch(error => console.log(error));
